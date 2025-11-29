@@ -1,7 +1,7 @@
 import { streamText, UIMessage, convertToModelMessages, stepCountIs } from "ai";
 
-import { pokemonTool } from "./tools/pokemon";
 import { systemPrompt } from "./prompts/system";
+import { tools } from "./tools/tools";
 
 export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
@@ -11,9 +11,7 @@ export async function POST(req: Request) {
     messages: convertToModelMessages(messages),
     stopWhen: stepCountIs(5),
     system: systemPrompt,
-    tools: {
-      pokemon: pokemonTool,
-    },
+    tools,
   });
 
   return result.toUIMessageStreamResponse();
