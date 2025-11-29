@@ -10,7 +10,7 @@ export async function POST(req: Request) {
     model: "openai/gpt-4o-mini",
     messages: convertToModelMessages(messages),
     stopWhen: stepCountIs(5),
-    system: systemPrompt,
+    system: systemPrompt.trim(),
     tools,
   });
 
