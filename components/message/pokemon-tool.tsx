@@ -11,7 +11,7 @@ type PokemonToolPartProps = {
 };
 
 export function PokemonToolPart({ part, partKey }: PokemonToolPartProps) {
-  if (part.state === "input-available") {
+  if (part.state === "input-available" || part.state === "input-streaming") {
     return <PokemonCardSkeleton key={partKey} />;
   }
 
