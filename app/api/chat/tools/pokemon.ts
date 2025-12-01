@@ -1,4 +1,4 @@
-import { PokemonResponse } from "@/app/types/pokemon-response";
+import { PokemonResponse } from "@/types/pokemon-response";
 import { tool } from "ai";
 import { z } from "zod";
 

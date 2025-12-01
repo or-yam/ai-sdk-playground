@@ -17,14 +17,11 @@ import {
   PromptInputTextarea,
 } from "@/components/ai-elements/prompt-input";
 import { PokemonCard, PokemonCardSkeleton } from "@/components/pokemon-card";
-import { UIMessage, UIDataTypes } from "ai";
 import { useChat } from "@ai-sdk/react";
 import { useState } from "react";
-import { Tools } from "@/app/api/chat/tools/tools";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { AlertCircleIcon } from "lucide-react";
-
-type ChatMessage = UIMessage<never, UIDataTypes, Tools>;
+import { ChatMessage } from "@/types/chat";
 
 export default function Chat() {
   const [input, setInput] = useState("");

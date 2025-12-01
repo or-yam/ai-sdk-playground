@@ -9,7 +9,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
-import { PokemonResponse } from "@/app/types/pokemon-response";
+import { PokemonResponse } from "@/types/pokemon-response";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 

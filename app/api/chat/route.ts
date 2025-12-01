@@ -7,7 +7,7 @@ export async function POST(req: Request) {
   const { messages }: { messages: UIMessage[] } = await req.json();
 
   const result = streamText({
-    model: "openai/gpt-4o-mini",
+    model: "openai/gpt-4o",
     messages: convertToModelMessages(messages),
     stopWhen: stepCountIs(5),
     system: systemPrompt.trim(),
