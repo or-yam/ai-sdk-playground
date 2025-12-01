@@ -54,6 +54,7 @@ export default function Chat() {
               <PromptInputTextarea
                 onChange={(e) => setInput(e.currentTarget.value)}
                 value={input}
+                placeholder="Ask me anything about Pokemon..."
               />
             </PromptInputBody>
             <PromptInputFooter>

@@ -30,6 +30,10 @@ export function MessagePart({
     | PartRenderer<typeof part.type>
     | undefined;
 
+  if (!Renderer) {
+    console.log(part.type);
+  }
+
   return Renderer ? (
     <Renderer part={part as PartByType<typeof part.type>} partKey={partKey} />
   ) : null;
